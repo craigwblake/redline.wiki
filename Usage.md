@@ -6,13 +6,14 @@ There are several tools provided by the Redline package which are useful when wo
 
 The scanner tool can be invoked from the command line using the main class org.freecompany.redline.Scanner. From the command line this class accepts as it's single argument a path to a valid RPM file. If the file specified by the providing path does not exist, or if the file in not a valid RPM archive an exception will be thrown. And example of invoking the scanner follows:
 
-java -cp redline.jar org.freecompany.redline.Scanner test.rpm
+*java -cp redline.jar org.freecompany.redline.Scanner test.rpm*
+
 The scanner is most useful for debugging RPM files and tools as it generates a significant amount of output. For more generalized RPM information the standard RPM tools are recommended.
 Builder
 
 The builder is the main entry point for constructing RPM files programmatically. The tool is used by constructing an instance of the org.freecompany.redline.Builder class and adding files and headers to the archive. When the builder is configured a final call will generate the RPM file to a given java.nio.channels.FileChannel.
 
-Ant
+**Ant**
 
 Redline can be used to package projects that use the Ant build system. Included in the source and binary distributions is an Ant task that can be used within an Ant build script to construct an RPM distributable. The task can be defined using the antlib namespace convention by binding the namespace antlib:org.freecompany.redline.ant and using the namespace prefix to reference the rpm task type. An example of using the build in Ant task follows:
 
