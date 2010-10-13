@@ -17,7 +17,7 @@ Ant
 Redline can be used to package projects that use the Ant build system. Included in the source and binary distributions is an Ant task that can be used within an Ant build script to construct an RPM distributable. The task can be defined using the antlib namespace convention by binding the namespace antlib:org.freecompany.redline.ant and using the namespace prefix to reference the rpm task type. An example of using the build in Ant task follows:
 
 
-	*<project name='test' default='rpm' xmlns:redline='antlib:org.freecompany.redline.ant'>
+	<project name='test' default='rpm' xmlns:redline='antlib:org.freecompany.redline.ant'>
 
 	<target name='rpm'>
 	<mkdir dir='rpms'/>
@@ -30,6 +30,6 @@ Redline can be used to package projects that use the Ant build system. Included 
 
 	</target>
 
-	</project>*
+	</project>
 				
 This build script creates a new RPM file named test-1.2.3-1.noarch.rpm in the rpms directory containing the local file test-1.2.3.jar to be installed into /use/share/java on the installation machine. In addition a symbolic link is included from the packaged file to /usr/share/java/test.jar. The resulting RPM has a dependency on an RPM named test-lib.
