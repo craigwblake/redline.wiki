@@ -2,4 +2,4 @@ Redline is a pure Java library for manipulating RPM Package Manager packages. Cu
 
 [[Usage]]
 
-Please note that the source distribution build script requires Maven 2 or later. The bundle binary distribution packages all required dependencies in one distributable JAR and contains all classes needed to use Redline in an Ant build script.
+Please note that the source build script requires Maven 2 or later. The bundle binary distribution packages all required dependencies in one distributable JAR and contains all classes needed to use Redline in an Ant build script.
