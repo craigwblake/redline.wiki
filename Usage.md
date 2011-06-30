@@ -9,6 +9,7 @@ The scanner tool can be invoked from the command line using the main class org.f
 **java -cp redline.jar org.freecompany.redline.Scanner test.rpm**
 
 The scanner is most useful for debugging RPM files and tools as it generates a significant amount of output. For more generalized RPM information the standard RPM tools are recommended.
+
 Builder
 
 The builder is the main entry point for constructing RPM files programmatically. The tool is used by constructing an instance of the org.freecompany.redline.Builder class and adding files and headers to the archive. When the builder is configured a final call will generate the RPM file to a given java.nio.channels.FileChannel.
